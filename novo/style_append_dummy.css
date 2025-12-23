@@ -1,0 +1,112 @@
+/* Bonuses Section */
+.bonus-card {
+    background: linear-gradient(145deg, #2d3436, #000);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bonus-icon {
+    font-size: 2rem;
+    background: var(--primary);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Pricing Section */
+.pricing-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    /* Center vertically so prominent one stands out */
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.pricing-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    padding: 40px;
+    border-radius: 30px;
+    width: 350px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.pricing-card.premium {
+    background: linear-gradient(180deg, rgba(255, 94, 98, 0.1), rgba(0, 0, 0, 0));
+    border: 2px solid var(--primary);
+    transform: scale(1.05);
+    z-index: 10;
+    box-shadow: 0 0 40px rgba(255, 94, 98, 0.2);
+}
+
+.pricing-card.premium:hover {
+    transform: scale(1.08);
+}
+
+.badge-best-seller {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.price-display {
+    margin: 20px 0;
+}
+
+.price-display .old {
+    text-decoration: line-through;
+    color: var(--gray);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.price-display .current {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--white);
+}
+
+.features-list {
+    list-style: none;
+    text-align: left;
+    margin: 30px 0;
+}
+
+.features-list li {
+    margin-bottom: 15px;
+    color: var(--gray);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.features-list li.highlight {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.check-icon {
+    color: var(--secondary);
+    font-weight: bold;
+}
